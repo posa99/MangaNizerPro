@@ -1,0 +1,7 @@
+{
+  "name": "Mangaizer Pro",
+  "description": "Transform any photo into a professional-grade Japanese manga panel using advanced AI image editing. Choose from Shōnen, Seinen, Shōjo, and Horror styles.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
